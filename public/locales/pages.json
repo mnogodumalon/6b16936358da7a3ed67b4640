@@ -1,0 +1,33 @@
+{
+  "pages": {
+    "en": {
+      "Alle Bestände sind ausreichend — es gibt noch keine Entnahmen.": "All stock levels are sufficient — no withdrawals yet.",
+      "Alle Bestände sind ausreichend — zuletzt hat {0} {1} entnommen.": "All stock levels are sufficient — {0} last withdrew {1}.",
+      "Artikel je Kategorie": "Items per category",
+      "Artikel unter Mindestbestand": "Items below minimum stock",
+      "Artikel, die knapp werden": "Items running low",
+      "Ausreichend": "Sufficient",
+      "Bald knapp: {0}.": "Running low soon: {0}.",
+      "Bestand je Artikel": "Stock per item",
+      "Entnahme erfassen": "Record withdrawal",
+      "Entnahmen heute": "Withdrawals today",
+      "Kategorie": "Category",
+      "Keine Artikel in dieser Ansicht.": "No items in this view.",
+      "Lagerort": "Storage location",
+      "Lege zuerst einen Artikel an.": "Create an item first.",
+      "Letzte Entnahmen": "Recent withdrawals",
+      "Neuer Artikel": "New item",
+      "Noch kein Personal angelegt.": "No staff created yet.",
+      "Noch keine Entnahmen — sie erscheinen, sobald jemand einen QR-Code scannt.": "No withdrawals yet — they will appear as soon as someone scans a QR code.",
+      "Person anlegen": "Add person",
+      "QR-Code anzeigen": "Show QR code",
+      "QR-Code zum Ausdrucken": "Printable QR code",
+      "Unter Mindestbestand": "Below minimum stock",
+      "Wer den Code scannt, öffnet die Entnahmemaske genau für diesen Artikel.": "Whoever scans the code opens the withdrawal form for exactly this item.",
+      "Wird knapp": "Running low",
+      "Zum Nachbestellen: {0} — der Mindestbestand ist erreicht.": "To reorder: {0} — minimum stock level reached.",
+      "inaktiv": "inactive"
+    }
+  },
+  "v": 1
+}
