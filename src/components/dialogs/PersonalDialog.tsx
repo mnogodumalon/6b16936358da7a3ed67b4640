@@ -245,7 +245,7 @@ export function PersonalDialog({ open, onClose, onSubmit, defaultValues, recordI
         }
       }
       const photoContext = contextParts.length ? contextParts.join('\n') : undefined;
-      const schema = `{\n  "vorname": string | null, // Vorname\n  "nachname": string | null, // Nachname\n  "berufsgruppe": LookupValue | null, // Berufsgruppe (select one key: "elektriker" | "schlosser" | "mechatroniker") mapping: elektriker=Elektriker, schlosser=Schlosser, mechatroniker=Mechatroniker\n  "email": string | null, // E-Mail\n  "telefon": string | null, // Telefon\n  "aktiv": boolean | null, // Aktiv\n}`;
+      const schema = `{\n  "bemerkung": string | null, // Bemerkung\n  "vorname": string | null, // Vorname\n  "nachname": string | null, // Nachname\n  "berufsgruppe": LookupValue | null, // Berufsgruppe (select one key: "elektriker" | "schlosser" | "mechatroniker") mapping: elektriker=Elektriker, schlosser=Schlosser, mechatroniker=Mechatroniker\n  "email": string | null, // E-Mail\n  "telefon": string | null, // Telefon\n  "aktiv": boolean | null, // Aktiv\n}`;
       const raw = await extractFromInput<Record<string, unknown>>(schema, {
         dataUri: uri,
         userText: aiText.trim() || undefined,
@@ -311,12 +311,24 @@ export function PersonalDialog({ open, onClose, onSubmit, defaultValues, recordI
   const labelFor = (k: string) => dialogLabel(formEnhancements, k, fieldLabel('personal', k));
 
   const fieldBlocks: Record<string, React.ReactNode> = {
+    'bemerkung': (
+      <div key="bemerkung" className="space-y-1.5">
+        <Label htmlFor="bemerkung">{labelFor('bemerkung')}</Label>
+        <Textarea
+          id="bemerkung"
+          placeholder=""
+          value={fields.bemerkung ?? ''}
+          onChange={e => setFields(f => ({ ...f, bemerkung: e.target.value }))}
+          rows={3}
+        />
+      </div>
+    ),
     'vorname': (
       <div key="vorname" className="space-y-1.5">
         <Label htmlFor="vorname">{labelFor('vorname')} <span className="text-destructive" aria-hidden="true">*</span></Label>
         <Input
           id="vorname"
-          placeholder="z. B. Anna"
+          placeholder=""
           value={fields.vorname ?? ''}
           onChange={e => setFields(f => ({ ...f, vorname: e.target.value }))}
           required
@@ -331,7 +343,7 @@ export function PersonalDialog({ open, onClose, onSubmit, defaultValues, recordI
         <Label htmlFor="nachname">{labelFor('nachname')} <span className="text-destructive" aria-hidden="true">*</span></Label>
         <Input
           id="nachname"
-          placeholder="z. B. Müller"
+          placeholder=""
           value={fields.nachname ?? ''}
           onChange={e => setFields(f => ({ ...f, nachname: e.target.value }))}
           required
@@ -397,7 +409,7 @@ export function PersonalDialog({ open, onClose, onSubmit, defaultValues, recordI
           id="email"
           type="email"
           inputMode="email"
-          placeholder="z. B. anna.mueller@firma.de"
+          placeholder=""
           value={fields.email ?? ''}
           onChange={e => setFields(f => ({ ...f, email: e.target.value }))}
         />
@@ -451,7 +463,7 @@ export function PersonalDialog({ open, onClose, onSubmit, defaultValues, recordI
   //     kein passendes Backend-Feld in orderedFields) erscheinen NICHT als
   //     Input, sondern unten als kompakte 'Berechnungen'-Übersicht oder als
   //     Inline-Hint unter dem letzten beitragenden Input.
-  const FIELD_LABELS: Record<string, string> = {"vorname": "Vorname", "nachname": "Nachname", "berufsgruppe": "Berufsgruppe", "email": "E-Mail", "telefon": "Telefon", "aktiv": "Aktiv"};
+  const FIELD_LABELS: Record<string, string> = {"bemerkung": "Bemerkung", "vorname": "Vorname", "nachname": "Nachname", "berufsgruppe": "Berufsgruppe", "email": "E-Mail", "telefon": "Telefon", "aktiv": "Aktiv"};
   const CURRENCY_KEYS = new Set<string>([]);
   // Applookup-Referenz-Labels: pro applookup-Feld in dieser Form (ownKey)
   // eine Map { lookupKey: label } für ALLE Felder des Target-Schemas. Wird

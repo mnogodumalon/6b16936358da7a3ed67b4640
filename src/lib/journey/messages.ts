@@ -25,7 +25,7 @@ import { labelOf, type EntityKey } from './rules';
 
 /** The writable fields of each entity — the keys a message may address (generated). */
 export interface MessageFields {
-  "personal": "vorname" | "nachname" | "berufsgruppe" | "email" | "telefon" | "aktiv";
+  "personal": "bemerkung" | "vorname" | "nachname" | "berufsgruppe" | "email" | "telefon" | "aktiv";
   "lagerartikel": "artikelnummer" | "bezeichnung" | "kategorie" | "beschreibung" | "lagerort" | "einheit" | "aktueller_bestand" | "mindestbestand";
   "entnahmen": "artikel" | "menge" | "person" | "entnahmezeitpunkt" | "bemerkung";
 }

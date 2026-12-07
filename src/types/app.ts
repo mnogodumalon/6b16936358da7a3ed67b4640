@@ -52,6 +52,7 @@ export interface Personal {
   createdat: string;
   updatedat: string | null;
   fields: {
+    bemerkung?: string;
     vorname?: string;
     nachname?: string;
     berufsgruppe?: LookupValue;
@@ -129,6 +130,7 @@ export function lookupOption(app: string, field: string, key: string): LookupVal
 
 export const FIELD_TYPES: Record<string, Record<string, string>> = {
   'personal': {
+    'bemerkung': 'string/textarea',
     'vorname': 'string/text',
     'nachname': 'string/text',
     'berufsgruppe': 'lookup/select',

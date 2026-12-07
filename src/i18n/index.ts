@@ -1800,6 +1800,7 @@ export const LABELS: Record<CoreLocale, LabelBundle> = {
         "name": "Personal",
         "app_id": "6b1693514d0448fc955db57e",
         "fields": {
+          "bemerkung": "Bemerkung",
           "vorname": "Vorname",
           "nachname": "Nachname",
           "berufsgruppe": "Berufsgruppe",
@@ -1864,6 +1865,7 @@ export const LABELS: Record<CoreLocale, LabelBundle> = {
         "name": "Personnel",
         "app_id": "6b1693514d0448fc955db57e",
         "fields": {
+          "bemerkung": "Remark",
           "vorname": "First Name",
           "nachname": "Last Name",
           "berufsgruppe": "Occupational Group",

@@ -41,7 +41,7 @@
  *
  * Overlay content per entity (the host renders these — you never compose
  * Details blocks yourself):
- *   personal: vorname, nachname, berufsgruppe, email, telefon, aktiv  ·  ← entnahmen (list + contextual +)
+ *   personal: bemerkung, vorname, nachname, berufsgruppe, email, telefon, aktiv  ·  ← entnahmen (list + contextual +)
  *   lagerartikel: artikelnummer, bezeichnung, kategorie, beschreibung, lagerort, einheit, aktueller_bestand, mindestbestand  ·  ← entnahmen (list + contextual +)
  *   entnahmen: artikel, menge, person, entnahmezeitpunkt, bemerkung  ·  → lagerartikel · → personal
  */

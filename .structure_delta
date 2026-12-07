@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "changes": [
+    {
+      "kind": "field_added",
+      "entity": "personal",
+      "field": "bemerkung",
+      "fulltype": "string/textarea",
+      "label": "Bemerkung"
+    }
+  ],
+  "counts": {
+    "field_added": 1
+  },
+  "harmless_only": false
+}

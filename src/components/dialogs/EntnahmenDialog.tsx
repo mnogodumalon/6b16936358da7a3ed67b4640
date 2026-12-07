@@ -373,7 +373,7 @@ export function EntnahmenDialog({ open, onClose, onSubmit, defaultValues, record
         <Label htmlFor="artikel">{labelFor('artikel')} <span className="text-destructive" aria-hidden="true">*</span></Label>
         <Combobox
           id="artikel"
-          placeholder="Welcher Artikel?"
+          placeholder=""
           items={lagerartikelListAll.map(r => ({
             id: r.record_id,
             label: displayNameOf('lagerartikel', r.fields as Record<string, unknown>) || r.record_id,
@@ -397,7 +397,7 @@ export function EntnahmenDialog({ open, onClose, onSubmit, defaultValues, record
           inputMode="decimal"
           step="any"
           {...numberInputProps(formEnhancements, 'menge')}
-          placeholder="z. B. 5"
+          placeholder=""
           value={fields.menge !== undefined ? fields.menge : (computedValues['menge'] ?? '')}
           onChange={e => setFields(f => ({ ...f, menge: clampNumberValue(formEnhancements, 'menge', e.target.value) }))}
         />
@@ -411,7 +411,7 @@ export function EntnahmenDialog({ open, onClose, onSubmit, defaultValues, record
         <Label htmlFor="person">{labelFor('person')} <span className="text-destructive" aria-hidden="true">*</span></Label>
         <Combobox
           id="person"
-          placeholder="Wer entnimmt?"
+          placeholder=""
           items={personalListAll.map(r => ({
             id: r.record_id,
             label: displayNameOf('personal', r.fields as Record<string, unknown>) || r.record_id,
@@ -431,7 +431,7 @@ export function EntnahmenDialog({ open, onClose, onSubmit, defaultValues, record
         <Label htmlFor="entnahmezeitpunkt">{labelFor('entnahmezeitpunkt')}</Label>
         <DatePicker
           id="entnahmezeitpunkt"
-          placeholder="Wann wurde entnommen?"
+          placeholder=""
           mode="datetime"
           value={fields.entnahmezeitpunkt ?? null}
           onChange={v => setFields(f => ({ ...f, entnahmezeitpunkt: v ?? undefined }))}
@@ -443,7 +443,7 @@ export function EntnahmenDialog({ open, onClose, onSubmit, defaultValues, record
         <Label htmlFor="bemerkung">{labelFor('bemerkung')}</Label>
         <Textarea
           id="bemerkung"
-          placeholder="Anlass oder Hinweis zur Entnahme"
+          placeholder=""
           value={fields.bemerkung ?? ''}
           onChange={e => setFields(f => ({ ...f, bemerkung: e.target.value }))}
           rows={3}
@@ -478,7 +478,7 @@ export function EntnahmenDialog({ open, onClose, onSubmit, defaultValues, record
   // eine Map { lookupKey: label } für ALLE Felder des Target-Schemas. Wird
   // beim Render-Walk gefiltert auf die in der computed-Formel tatsächlich
   // referenzierten lookupKeys (siehe applookupRefs unten).
-  const APPLOOKUP_LABELS: Record<string, Record<string, string>> = {"artikel": {"artikelnummer": "Artikelnummer", "bezeichnung": "Bezeichnung", "kategorie": "Kategorie", "beschreibung": "Beschreibung", "lagerort": "Lagerort", "einheit": "Einheit", "aktueller_bestand": "Aktueller Bestand", "mindestbestand": "Mindestbestand"}, "person": {"vorname": "Vorname", "nachname": "Nachname", "berufsgruppe": "Berufsgruppe", "email": "E-Mail", "telefon": "Telefon", "aktiv": "Aktiv"}};
+  const APPLOOKUP_LABELS: Record<string, Record<string, string>> = {"artikel": {"artikelnummer": "Artikelnummer", "bezeichnung": "Bezeichnung", "kategorie": "Kategorie", "beschreibung": "Beschreibung", "lagerort": "Lagerort", "einheit": "Einheit", "aktueller_bestand": "Aktueller Bestand", "mindestbestand": "Mindestbestand"}, "person": {"bemerkung": "Bemerkung", "vorname": "Vorname", "nachname": "Nachname", "berufsgruppe": "Berufsgruppe", "email": "E-Mail", "telefon": "Telefon", "aktiv": "Aktiv"}};
   const inputFields = useMemo(() => flattenFieldOrder(orderedFields), [orderedFieldsKey]);
   const backendFieldSet = useMemo(() => new Set(inputFields), [inputFields.join(',')]);
   const virtualComputed = useMemo(

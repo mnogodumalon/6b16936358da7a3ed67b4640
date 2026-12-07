@@ -31,6 +31,7 @@ export function PersonalDetails({
   return (
     <>
       <RecordSection title={t('details')} cols={2}>
+        <RecordField label={fieldLabel('personal', 'bemerkung')} value={record.fields.bemerkung} format="longtext" className="md:col-span-2" />
         <RecordField label={fieldLabel('personal', 'vorname')} value={record.fields.vorname} format="text" />
         <RecordField label={fieldLabel('personal', 'nachname')} value={record.fields.nachname} format="text" />
         <RecordField label={fieldLabel('personal', 'berufsgruppe')} value={record.fields.berufsgruppe} format="pill" />

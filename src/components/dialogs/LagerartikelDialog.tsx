@@ -318,7 +318,7 @@ export function LagerartikelDialog({ open, onClose, onSubmit, defaultValues, rec
         <Label htmlFor="artikelnummer">{labelFor('artikelnummer')} <span className="text-destructive" aria-hidden="true">*</span></Label>
         <Input
           id="artikelnummer"
-          placeholder="z. B. ART-2026-001"
+          placeholder=""
           value={fields.artikelnummer ?? ''}
           onChange={e => setFields(f => ({ ...f, artikelnummer: e.target.value }))}
           required
@@ -333,7 +333,7 @@ export function LagerartikelDialog({ open, onClose, onSubmit, defaultValues, rec
         <Label htmlFor="bezeichnung">{labelFor('bezeichnung')} <span className="text-destructive" aria-hidden="true">*</span></Label>
         <Input
           id="bezeichnung"
-          placeholder="z. B. Akkuschrauber 18 V"
+          placeholder=""
           value={fields.bezeichnung ?? ''}
           onChange={e => setFields(f => ({ ...f, bezeichnung: e.target.value }))}
           required
@@ -397,7 +397,7 @@ export function LagerartikelDialog({ open, onClose, onSubmit, defaultValues, rec
         <Label htmlFor="beschreibung">{labelFor('beschreibung')}</Label>
         <Textarea
           id="beschreibung"
-          placeholder="Was sollte man wissen?"
+          placeholder=""
           value={fields.beschreibung ?? ''}
           onChange={e => setFields(f => ({ ...f, beschreibung: e.target.value }))}
           rows={3}
@@ -409,7 +409,7 @@ export function LagerartikelDialog({ open, onClose, onSubmit, defaultValues, rec
         <Label htmlFor="lagerort">{labelFor('lagerort')} <span className="text-destructive" aria-hidden="true">*</span></Label>
         <Input
           id="lagerort"
-          placeholder="z. B. Regal A-03"
+          placeholder=""
           value={fields.lagerort ?? ''}
           onChange={e => setFields(f => ({ ...f, lagerort: e.target.value }))}
           required
@@ -503,7 +503,7 @@ export function LagerartikelDialog({ open, onClose, onSubmit, defaultValues, rec
           inputMode="decimal"
           step="any"
           {...numberInputProps(formEnhancements, 'aktueller_bestand')}
-          placeholder="z. B. 25"
+          placeholder=""
           value={fields.aktueller_bestand !== undefined ? fields.aktueller_bestand : (computedValues['aktueller_bestand'] ?? '')}
           onChange={e => setFields(f => ({ ...f, aktueller_bestand: clampNumberValue(formEnhancements, 'aktueller_bestand', e.target.value) }))}
         />
@@ -521,7 +521,7 @@ export function LagerartikelDialog({ open, onClose, onSubmit, defaultValues, rec
           inputMode="decimal"
           step="any"
           {...numberInputProps(formEnhancements, 'mindestbestand')}
-          placeholder="z. B. 5"
+          placeholder=""
           value={fields.mindestbestand !== undefined ? fields.mindestbestand : (computedValues['mindestbestand'] ?? '')}
           onChange={e => setFields(f => ({ ...f, mindestbestand: clampNumberValue(formEnhancements, 'mindestbestand', e.target.value) }))}
         />

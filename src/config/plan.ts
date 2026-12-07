@@ -31,13 +31,13 @@ export const NOUNS: Record<string, { one: string; many: string }> = {
     "one": "Mitarbeiter",
     "many": "Personal"
   },
-  "lagerartikel": {
-    "one": "Lagerartikel",
-    "many": "Lagerartikel"
-  },
   "entnahmen": {
     "one": "Entnahme",
     "many": "Entnahmen"
+  },
+  "lagerartikel": {
+    "one": "Lagerartikel",
+    "many": "Lagerartikel"
   }
 };
 

@@ -32,9 +32,9 @@
           "entity": "entnahmen",
           "op": "create",
           "fields": [
-            "artikel",
             "menge",
             "person",
+            "artikel",
             "bemerkung"
           ]
         }

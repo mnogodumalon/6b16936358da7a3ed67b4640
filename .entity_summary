@@ -51,11 +51,11 @@ There is NO `@/config/appIds`, no `@/config/lookupOptions` and no
 `@/lib/urlUtils` — APP_IDS and LOOKUP_OPTIONS come from `@/types/app`,
 createRecordUrl from the service. Note the lowercase `l` in the service path.
 
-- Personal (personal): vorname!^[string/text], nachname!^[string/text], berufsgruppe!^[lookup/select: elektriker|schlosser|mechatroniker], email^[string/email] "E-Mail", telefon^[string/tel], aktiv[bool]
+- Personal (personal): bemerkung[string/textarea], vorname!^[string/text], nachname!^[string/text], berufsgruppe![lookup/select: elektriker|schlosser|mechatroniker], email^[string/email] "E-Mail", telefon^[string/tel], aktiv[bool]
   ≡ 3 records at build time
   ◈ berufsgruppe → choice (3 options, ChoiceGroup)
   ⚙ getPersonal() · getPersonalEntry(id) · createPersonalEntry(fields) · updatePersonalEntry(id, fields) · deletePersonalEntry(id) · queryPersonal({ filter, orderby, limit, offset, fields }) · countPersonal(filter?)
-- Lagerartikel (lagerartikel): artikelnummer!^[string/text], bezeichnung!^[string/text], kategorie!^[lookup/radio: werkzeug|ersatzteil|material], beschreibung^[string/textarea], lagerort!^[string/text], einheit![lookup/select: stueck|meter|liter|kilogramm|packung], aktueller_bestand![number], mindestbestand[number]
+- Lagerartikel (lagerartikel): artikelnummer!^[string/text], bezeichnung!^[string/text], kategorie![lookup/radio: werkzeug|ersatzteil|material], beschreibung[string/textarea], lagerort!^[string/text], einheit![lookup/select: stueck|meter|liter|kilogramm|packung], aktueller_bestand![number], mindestbestand[number]
   ≡ 3 records at build time
   ◈ kategorie → choice (3 options, ChoiceGroup) · einheit → choice (5 options, ChoiceGroup) · aktueller_bestand → stock (show it, warn on overshoot)
   ⚙ getLagerartikel() · getLagerartikelEntry(id) · createLagerartikelEntry(fields) · updateLagerartikelEntry(id, fields) · deleteLagerartikelEntry(id) · queryLagerartikel({ filter, orderby, limit, offset, fields }) · countLagerartikel(filter?)

@@ -19,7 +19,7 @@ export type EntityKey = 'personal' | 'lagerartikel' | 'entnahmen';
 /** The text fields of each entity — what a search may run over (generated;
  *  `never` for an entity without text of its own, e.g. a link table). */
 export interface StringFields {
-  "personal": "vorname" | "nachname" | "email" | "telefon";
+  "personal": "bemerkung" | "vorname" | "nachname" | "email" | "telefon";
   "lagerartikel": "artikelnummer" | "bezeichnung" | "beschreibung" | "lagerort";
   "entnahmen": "bemerkung";
 }
@@ -121,6 +121,14 @@ export const ENTITIES: Record<EntityKey, EntityInfo> = {
 
 export const FIELD_RULES: Record<EntityKey, Record<string, FieldRule>> = {
   "personal": {
+    "bemerkung": {
+      "key": "bemerkung",
+      "fulltype": "string/textarea",
+      "kind": "textarea",
+      "required": false,
+      "label": "Bemerkung",
+      "writable": true
+    },
     "vorname": {
       "key": "vorname",
       "fulltype": "string/text",

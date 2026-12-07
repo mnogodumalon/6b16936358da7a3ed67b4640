@@ -1,1 +1,3 @@
 Für die Serviceabteilung unseres Unternehmens wollen wir das Personal (3 Elektriker, 4 Schlosser, 1 Mechatroniker) und den Werkzeug-, Ersatzteil und Materialbestand managen. Ausgeliehen werden können sollen die Materialien durch ein öffentlich zugängliches Formular das über einen QR-Code zugänglich ist. Im Lager einfach den QR-Code am Lagerort des jeweiligen Artikels scannen, Menge eingeben, speichern und schon ist eine Entnahme erledigt. Also, der QR-Code muss zum Artikel passen und sofort die Entnahmemaske für genau diesen Artikel aufrufen.
+
+Füge ein Bemerkungsfeld zu Personal hinzu
